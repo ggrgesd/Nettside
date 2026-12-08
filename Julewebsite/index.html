@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santa's Winter Chaos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>SANTA'S <span>WINTER CHAOS</span></h1>
+    <p>NORTH POLE IS COOKED.</p>
+</header>
+
+<main>
+    <section class="game">
+        <div class="hud">
+            <div>SCORE <strong id="score">0</strong></div>
+            <div>COOKIES <strong id="cookies">0</strong></div>
+            <div>LIVES <strong id="lives">3</strong></div>
+            <div>BEST <strong id="best">0</strong></div>
+        </div>
+
+        <div class="game-screen">
+            <canvas id="game" width="900" height="500"></canvas>
+
+            <div id="overlay" class="overlay">
+                <h2 id="overlay-title">WINTER CHAOS</h2>
+                <p id="overlay-text">Survive the winter.</p>
+                <button id="play-button">PLAY GAME</button>
+            </div>
+        </div>
+
+        <div class="controls">
+            A / D - MOVE
+            <span>SPACE - JUMP</span>
+            <span>SHIFT - DASH</span>
+        </div>
+    </section>
+
+    <section class="shop">
+        <div class="shop-header">
+            <h2>SKIN MARKET</h2>
+            <p>Your cookies: <strong id="shop-balance">0</strong></p>
+        </div>
+
+        <div id="skin-grid" class="skin-grid"></div>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

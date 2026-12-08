@@ -1,0 +1,205 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px 12px;
+    background: #080b16;
+    color: white;
+    font-family: 'Press Start 2P', monospace;
+    text-align: center;
+}
+
+header {
+    margin-bottom: 25px;
+}
+
+header h1 {
+    color: #ff405e;
+    font-size: clamp(17px, 4vw, 32px);
+    line-height: 1.7;
+}
+
+header h1 span {
+    color: #55ddff;
+}
+
+header p {
+    color: #7e8ba8;
+    font-size: 10px;
+}
+
+main {
+    max-width: 900px;
+    margin: auto;
+}
+
+.game {
+    background: #11172a;
+    border: 2px solid #55ddff;
+    box-shadow: 0 0 25px #55ddff22;
+}
+
+.hud {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 17px 5px;
+    font-size: 10px;
+    color: #aab5d0;
+}
+
+.hud strong {
+    display: block;
+    color: #ffe36e;
+    margin-top: 12px;
+    font-size: 15px;
+}
+
+.game-screen {
+    position: relative;
+    width: 100%;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    image-rendering: pixelated;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: #070b19eF;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+.overlay.hidden {
+    display: none;
+}
+
+.overlay h2 {
+    font-size: clamp(18px, 4vw, 32px);
+    color: #ff405e;
+    line-height: 1.7;
+}
+
+.overlay p {
+    font-size: 10px;
+    color: #55ddff;
+    line-height: 2;
+}
+
+button {
+    cursor: pointer;
+    font-family: inherit;
+    border: 2px solid #55ddff;
+    background: #152a44;
+    color: white;
+    padding: 16px;
+    font-size: 10px;
+    transition: 0.2s;
+}
+
+button:hover:not(:disabled) {
+    background: #55ddff;
+    color: #080b16;
+}
+
+button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.controls {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 18px 5px;
+    font-size: 9px;
+    color: #55ddff;
+}
+
+/* SHOP */
+
+.shop {
+    margin-top: 30px;
+    padding: 25px;
+    background: #11172a;
+    border: 2px solid #ff405e;
+}
+
+.shop-header h2 {
+    color: #ffe36e;
+    font-size: 17px;
+}
+
+.shop-header p {
+    color: #55ddff;
+    font-size: 11px;
+    margin: 20px 0;
+}
+
+.skin-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.skin-card {
+    background: #1b2540;
+    border: 1px solid #344566;
+    padding: 15px 8px;
+}
+
+.skin-art {
+    width: 55px;
+    height: 55px;
+    margin: 5px auto 20px;
+    border: 5px solid white;
+    border-radius: 8px;
+}
+
+.skin-card h3 {
+    font-size: 9px;
+    color: #55ddff;
+    line-height: 2;
+}
+
+.skin-card p {
+    font-size: 8px;
+    color: #aab5d0;
+    line-height: 2;
+}
+
+.skin-card button {
+    width: 100%;
+    margin-top: 10px;
+    font-size: 8px;
+}
+
+@media(max-width: 650px) {
+    .skin-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .shop {
+        padding: 12px;
+    }
+
+    .controls {
+        font-size: 7px;
+    }
+}
